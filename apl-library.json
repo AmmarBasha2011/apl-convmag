@@ -1,20 +1,20 @@
 {
-  "name": "convmag",
-  "package": "convmag",
-  "version": "1.0.0",
-  "title": "مكتبة convmag — مكتبة convmag للغة APL للغة APL",
-  "description": "مكتبة convmag للغة APL. كلمات عربية للغة APL تلف حزمة convmag.",
-  "entry": "convmag_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "convmag"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "convmag"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-convmag"
+ "name": "convmag",
+ "package": "convmag",
+ "version": "1.0.0",
+ "title": "مكتبة convmag للغة APL",
+ "description": "مكتبة convmag للغة APL. كلمات عربية للغة APL تلف حزمة convmag.",
+ "entry": "convmag_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "convmag"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "convmag"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-convmag"
 }
