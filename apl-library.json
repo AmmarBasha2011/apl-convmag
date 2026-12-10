@@ -3,7 +3,7 @@
  "package": "convmag",
  "version": "1.0.0",
  "title": "مكتبة convmag للغة APL",
- "description": "مكتبة convmag للغة APL. كلمات عربية للغة APL تلف حزمة convmag.",
+ "description": "تحويل وحدات المغناطيسية بأسماء عربية: تسلا إلى مغناطون بور، وحساب حجم الخلية.",
  "entry": "convmag_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
